@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>T-Mobile US – Risk & Compliance Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 20px;
+    }
+    h1 {
+      color: #e20074;
+    }
+    .kpi-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .kpi {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .issues {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+    canvas {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>T-Mobile US — Risk & Compliance Dashboard</h1>
+<p><strong>Quarter:</strong> Q3 2025 | <strong>Lens:</strong> Risk & Compliance | <strong>Student ID:</strong> x18153658</p>
+
+<div class="kpi-container">
+  <div class="kpi">
+    <h3>Service Revenue</h3>
+    <p>$18.24bn</p>
+    <small>▲ 9.1% YoY</small>
+  </div>
+  <div class="kpi">
+    <h3>Core Adjusted EBITDA</h3>
+    <p>$8.68bn</p>
+    <small>▲ 5.6% YoY</small>
+  </div>
+  <div class="kpi">
+    <h3>Operating Cash Flow</h3>
+    <p>$7.46bn</p>
+    <small>▲ 21.5% YoY</small>
+  </div>
+  <div class="kpi">
+    <h3>Debt Redeemed (2026)</h3>
+    <p>$1.5bn</p>
+    <small>Risk reduction action</small>
+  </div>
+</div>
+
+<canvas id="revenueChart"></canvas>
+<canvas id="cashChart"></canvas>
+
+<div class="issues">
+  <h3>Current Risk Issues (Last 90 Days)</h3>
+  <ul>
+    <li>Network perception risk impacting postpaid conversion momentum in Q4 2025</li>
+    <li>Integration execution and cost overrun risk related to UScellular transaction</li>
+    <li>Refinancing and interest rate exposure ahead of 2026 maturities</li>
+    <li>Marketing ROI sensitivity as competitive intensity increases</li>
+  </ul>
+</div>
+
+<script>
+  const revenueCtx = document.getElementById('revenueChart');
+  new Chart(revenueCtx, {
+    type: 'line',
+    data: {
+      labels: ['Q2 2024','Q3 2024','Q4 2024','Q1 2025','Q2 2025','Q3 2025'],
+      datasets: [{
+        label: 'Service Revenue ($bn)',
+        data: [16.9,17.2,17.6,17.9,18.1,18.24],
+        borderWidth: 2
+      }]
+    }
+  });
+
+  const cashCtx = document.getElementById('cashChart');
+  new Chart(cashCtx, {
+    type: 'line',
+    data: {
+      labels: ['Q2 2024','Q3 2024','Q4 2024','Q1 2025','Q2 2025','Q3 2025'],
+      datasets: [{
+        label: 'Operating Cash Flow ($bn)',
+        data: [5.9,6.1,6.5,6.8,7.1,7.46],
+        borderWidth: 2
+      }]
+    }
+  });
+</script>
+
+</body>
+</html>
